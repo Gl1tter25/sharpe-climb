@@ -2,7 +2,7 @@
 import { SYMBOLS } from './universe.js';
 import { clip, dot } from './posterior.js';
 
-const REF_CALM = 0.57;
+const REF_CALM = 0.66;
 const REF_STRESS = 0.38;
 const GAMMA = 26.5;
 const SYNC_GAMMA = 22.5;
